@@ -8,7 +8,7 @@ const show = computed(() => {
 </script>
 
 <template>
-    <template v-if="false">
+    <template v-if="show">
         <slot></slot>
     </template>
 </template>
